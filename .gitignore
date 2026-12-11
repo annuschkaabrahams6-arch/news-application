@@ -11,3 +11,7 @@ db.sqlite3
 staticfiles/
 .vscode/
 *.log
+
+# Generated documentation cache
+/docs/build/doctrees/
+/news_github.txt

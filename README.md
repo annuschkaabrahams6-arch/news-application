@@ -228,3 +228,66 @@ the configured and tested database for this submission.
 
 Annuschka Abrahams
 Software Engineering Capstone Project
+
+## Running with Docker
+
+Install Docker and ensure the Docker engine is running.
+
+Clone the repository:
+
+```bash
+git clone https://github.com/annuschkaabrahams6-arch/news-application.git
+cd news-application
+```
+
+Build the Docker image:
+
+```bash
+docker build -t news-application:latest .
+```
+
+Run the application:
+
+```bash
+docker run --rm -p 127.0.0.1:8000:8000 news-application:latest
+```
+
+Open http://127.0.0.1:8000/ in your browser.
+
+Database migrations run automatically when the container starts.
+The standalone Docker demonstration uses SQLite by default.
+MariaDB remains supported through environment variables.
+For MariaDB inside Docker, configure a database host accessible
+from the container and provide credentials through an environment file.
+
+Never commit passwords, private environment files or secret keys.
+The Docker configuration is intended for development and testing.
+Data in the standalone container is temporary unless persistent
+storage is configured.
+
+## Sphinx Documentation
+
+Activate the project virtual environment and install the dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Generate the documentation:
+
+```bash
+cd docs
+make html
+```
+
+Open docs/build/html/index.html from the project root
+to view the generated documentation.
+
+## Docker Verification
+
+The Docker application was successfully built and tested on
+macOS and an independent Ubuntu environment.
+
+All database migrations completed successfully, Django reported
+zero system check issues, and the homepage returned HTTP 200.
+

@@ -1,3 +1,5 @@
+"""Web views for news management, editorial approval and reader subscriptions."""
+
 import requests
 
 from django.conf import settings

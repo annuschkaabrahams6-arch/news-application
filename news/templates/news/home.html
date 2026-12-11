@@ -1,0 +1,43 @@
+{% extends 'news/base.html' %}
+
+{% block content %}
+<h1>Latest News</h1>
+<p class="muted">Discover articles from our publishers and journalists.</p>
+
+{% for article in articles %}
+<div class="card">
+    <h2>
+        <a href="{% url 'article_detail' article.pk %}">
+            {{ article.title }}
+        </a>
+    </h2>
+
+    <p class="muted">
+        By {{ article.author.username }} |
+        {{ article.created_at|date:"d M Y" }}
+    </p>
+
+    {% if article.publisher %}
+        <p>Publisher: {{ article.publisher.name }}</p>
+    {% else %}
+        <p>Independent Journalist</p>
+    {% endif %}
+
+    <p>{{ article.content|truncatewords:40 }}</p>
+
+    {% if article.approved %}
+        <p>Status: Published</p>
+    {% else %}
+        <p>Status: Awaiting Approval</p>
+    {% endif %}
+
+    <a class="button" href="{% url 'article_detail' article.pk %}">
+        Read More
+    </a>
+</div>
+{% empty %}
+<div class="card">
+    <p>No articles are currently available.</p>
+</div>
+{% endfor %}
+{% endblock %}

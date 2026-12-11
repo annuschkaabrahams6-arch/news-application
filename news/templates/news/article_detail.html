@@ -1,0 +1,48 @@
+{% extends 'news/base.html' %}
+
+{% block content %}
+<div class="card">
+    <h1>{{ article.title }}</h1>
+
+    <p class="muted">
+        By {{ article.author.username }} |
+        {{ article.created_at|date:"d M Y" }}
+    </p>
+
+    {% if article.publisher %}
+        <p>Publisher: {{ article.publisher.name }}</p>
+    {% endif %}
+
+    {{ article.content|linebreaks }}
+
+    {% if article.approved %}
+        <p>Status: Published</p>
+    {% else %}
+        <p>Status: Awaiting Approval</p>
+    {% endif %}
+
+    {% if user.is_authenticated %}
+        {% if user.is_superuser or user.role == 'editor' or user.role == 'journalist' and user == article.author %}
+            <a class="button" href="{% url 'article_update' article.pk %}">
+                Edit Article
+            </a>
+            <a class="button danger" href="{% url 'article_delete' article.pk %}">
+                Delete Article
+            </a>
+        {% endif %}
+
+        {% if not article.approved %}
+            {% if user.role == 'editor' or user.is_superuser %}
+                <form method="post" action="{% url 'article_approve' article.pk %}">
+                    {% csrf_token %}
+                    <button class="success" type="submit">
+                        Approve Article
+                    </button>
+                </form>
+            {% endif %}
+        {% endif %}
+    {% endif %}
+
+    <p><a href="{% url 'home' %}">Back to News</a></p>
+</div>
+{% endblock %}

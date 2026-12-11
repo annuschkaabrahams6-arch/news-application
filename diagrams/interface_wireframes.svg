@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1580" viewBox="0 0 1200 1580">
+<rect x="0" y="0" width="1200" height="1580" rx="6" fill="#f1f5f9" stroke="#94a3b8"/>
+<text x="35" y="40" font-family="Arial" font-size="28" fill="#172b4d">News Application - User Interface Wireframes</text>
+<text x="35" y="70" font-family="Arial" font-size="16" fill="#172b4d">Software Engineering Capstone | Annuschka Abrahams</text>
+<rect x="35" y="95" width="540" height="340" rx="6" fill="white" stroke="#94a3b8"/>
+<rect x="35" y="95" width="540" height="42" rx="6" fill="#172b4d" stroke="#94a3b8"/>
+<text x="50" y="122" font-family="Arial" font-size="18" fill="white">News Application</text>
+<text x="355" y="122" font-family="Arial" font-size="14" fill="white">Home | Account</text>
+<text x="55" y="172" font-family="Arial" font-size="22" fill="#172b4d">Home - Latest Articles</text>
+<rect x="55" y="190" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="67" y="214" font-family="Arial" font-size="15" fill="#172b4d">Article title and author</text>
+<rect x="55" y="238" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="67" y="262" font-family="Arial" font-size="15" fill="#172b4d">Article summary</text>
+<rect x="55" y="286" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="67" y="310" font-family="Arial" font-size="15" fill="#172b4d">Publication date and status</text>
+<rect x="55" y="334" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="67" y="358" font-family="Arial" font-size="15" fill="#172b4d">Additional news articles</text>
+<rect x="55" y="385" width="220" height="32" rx="6" fill="#172b4d" stroke="#94a3b8"/>
+<text x="67" y="407" font-family="Arial" font-size="15" fill="white">Read More</text>
+<rect x="625" y="95" width="540" height="340" rx="6" fill="white" stroke="#94a3b8"/>
+<rect x="625" y="95" width="540" height="42" rx="6" fill="#172b4d" stroke="#94a3b8"/>
+<text x="640" y="122" font-family="Arial" font-size="18" fill="white">News Application</text>
+<text x="945" y="122" font-family="Arial" font-size="14" fill="white">Home | Account</text>
+<text x="645" y="172" font-family="Arial" font-size="22" fill="#172b4d">Login</text>
+<rect x="645" y="190" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="657" y="214" font-family="Arial" font-size="15" fill="#172b4d">Username</text>
+<rect x="645" y="238" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="657" y="262" font-family="Arial" font-size="15" fill="#172b4d">Password</text>
+<rect x="645" y="385" width="220" height="32" rx="6" fill="#172b4d" stroke="#94a3b8"/>
+<text x="657" y="407" font-family="Arial" font-size="15" fill="white">Log In</text>
+<rect x="35" y="455" width="540" height="340" rx="6" fill="white" stroke="#94a3b8"/>
+<rect x="35" y="455" width="540" height="42" rx="6" fill="#172b4d" stroke="#94a3b8"/>
+<text x="50" y="482" font-family="Arial" font-size="18" fill="white">News Application</text>
+<text x="355" y="482" font-family="Arial" font-size="14" fill="white">Home | Account</text>
+<text x="55" y="532" font-family="Arial" font-size="22" fill="#172b4d">Register</text>
+<rect x="55" y="550" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="67" y="574" font-family="Arial" font-size="15" fill="#172b4d">Username and email</text>
+<rect x="55" y="598" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="67" y="622" font-family="Arial" font-size="15" fill="#172b4d">First name and last name</text>
+<rect x="55" y="646" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="67" y="670" font-family="Arial" font-size="15" fill="#172b4d">Role: Reader / Editor / Journalist</text>
+<rect x="55" y="694" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="67" y="718" font-family="Arial" font-size="15" fill="#172b4d">Password and confirmation</text>
+<rect x="55" y="745" width="220" height="32" rx="6" fill="#172b4d" stroke="#94a3b8"/>
+<text x="67" y="767" font-family="Arial" font-size="15" fill="white">Create Account</text>
+<rect x="625" y="455" width="540" height="340" rx="6" fill="white" stroke="#94a3b8"/>
+<rect x="625" y="455" width="540" height="42" rx="6" fill="#172b4d" stroke="#94a3b8"/>
+<text x="640" y="482" font-family="Arial" font-size="18" fill="white">News Application</text>
+<text x="945" y="482" font-family="Arial" font-size="14" fill="white">Home | Account</text>
+<text x="645" y="532" font-family="Arial" font-size="22" fill="#172b4d">Create Article</text>
+<rect x="645" y="550" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="657" y="574" font-family="Arial" font-size="15" fill="#172b4d">Article title</text>
+<rect x="645" y="598" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="657" y="622" font-family="Arial" font-size="15" fill="#172b4d">Article content</text>
+<rect x="645" y="646" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="657" y="670" font-family="Arial" font-size="15" fill="#172b4d">Select publisher</text>
+<rect x="645" y="745" width="220" height="32" rx="6" fill="#172b4d" stroke="#94a3b8"/>
+<text x="657" y="767" font-family="Arial" font-size="15" fill="white">Submit for Approval</text>
+<rect x="35" y="815" width="540" height="340" rx="6" fill="white" stroke="#94a3b8"/>
+<rect x="35" y="815" width="540" height="42" rx="6" fill="#172b4d" stroke="#94a3b8"/>
+<text x="50" y="842" font-family="Arial" font-size="18" fill="white">News Application</text>
+<text x="355" y="842" font-family="Arial" font-size="14" fill="white">Home | Account</text>
+<text x="55" y="892" font-family="Arial" font-size="22" fill="#172b4d">Editorial Review</text>
+<rect x="55" y="910" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="67" y="934" font-family="Arial" font-size="15" fill="#172b4d">Article title and author</text>
+<rect x="55" y="958" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="67" y="982" font-family="Arial" font-size="15" fill="#172b4d">Article content</text>
+<rect x="55" y="1006" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="67" y="1030" font-family="Arial" font-size="15" fill="#172b4d">Status: Pending approval</text>
+<rect x="55" y="1054" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="67" y="1078" font-family="Arial" font-size="15" fill="#172b4d">Edit / Delete</text>
+<rect x="55" y="1105" width="220" height="32" rx="6" fill="#172b4d" stroke="#94a3b8"/>
+<text x="67" y="1127" font-family="Arial" font-size="15" fill="white">Approve Article</text>
+<rect x="625" y="815" width="540" height="340" rx="6" fill="white" stroke="#94a3b8"/>
+<rect x="625" y="815" width="540" height="42" rx="6" fill="#172b4d" stroke="#94a3b8"/>
+<text x="640" y="842" font-family="Arial" font-size="18" fill="white">News Application</text>
+<text x="945" y="842" font-family="Arial" font-size="14" fill="white">Home | Account</text>
+<text x="645" y="892" font-family="Arial" font-size="22" fill="#172b4d">My Subscriptions</text>
+<rect x="645" y="910" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="657" y="934" font-family="Arial" font-size="15" fill="#172b4d">Select publishers</text>
+<rect x="645" y="958" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="657" y="982" font-family="Arial" font-size="15" fill="#172b4d">Select journalists</text>
+<rect x="645" y="1105" width="220" height="32" rx="6" fill="#172b4d" stroke="#94a3b8"/>
+<text x="657" y="1127" font-family="Arial" font-size="15" fill="white">Save Subscriptions</text>
+<rect x="35" y="1175" width="540" height="340" rx="6" fill="white" stroke="#94a3b8"/>
+<rect x="35" y="1175" width="540" height="42" rx="6" fill="#172b4d" stroke="#94a3b8"/>
+<text x="50" y="1202" font-family="Arial" font-size="18" fill="white">News Application</text>
+<text x="355" y="1202" font-family="Arial" font-size="14" fill="white">Home | Account</text>
+<text x="55" y="1252" font-family="Arial" font-size="22" fill="#172b4d">Manage Publisher</text>
+<rect x="55" y="1270" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="67" y="1294" font-family="Arial" font-size="15" fill="#172b4d">Publisher name</text>
+<rect x="55" y="1318" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="67" y="1342" font-family="Arial" font-size="15" fill="#172b4d">Select editors</text>
+<rect x="55" y="1366" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="67" y="1390" font-family="Arial" font-size="15" fill="#172b4d">Select journalists</text>
+<rect x="55" y="1465" width="220" height="32" rx="6" fill="#172b4d" stroke="#94a3b8"/>
+<text x="67" y="1487" font-family="Arial" font-size="15" fill="white">Save Publisher</text>
+<rect x="625" y="1175" width="540" height="340" rx="6" fill="white" stroke="#94a3b8"/>
+<rect x="625" y="1175" width="540" height="42" rx="6" fill="#172b4d" stroke="#94a3b8"/>
+<text x="640" y="1202" font-family="Arial" font-size="18" fill="white">News Application</text>
+<text x="945" y="1202" font-family="Arial" font-size="14" fill="white">Home | Account</text>
+<text x="645" y="1252" font-family="Arial" font-size="22" fill="#172b4d">Create Newsletter</text>
+<rect x="645" y="1270" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="657" y="1294" font-family="Arial" font-size="15" fill="#172b4d">Newsletter title</text>
+<rect x="645" y="1318" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="657" y="1342" font-family="Arial" font-size="15" fill="#172b4d">Description</text>
+<rect x="645" y="1366" width="500" height="38" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="657" y="1390" font-family="Arial" font-size="15" fill="#172b4d">Select approved articles</text>
+<rect x="645" y="1465" width="220" height="32" rx="6" fill="#172b4d" stroke="#94a3b8"/>
+<text x="657" y="1487" font-family="Arial" font-size="15" fill="white">Save Newsletter</text>
+</svg>

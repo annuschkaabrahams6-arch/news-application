@@ -1,3 +1,5 @@
+"""Serializers for validating and converting news application data."""
+
 from rest_framework import serializers
 
 from .models import CustomUser, Article, Newsletter, Publisher

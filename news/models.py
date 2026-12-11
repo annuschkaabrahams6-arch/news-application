@@ -1,3 +1,5 @@
+"""Database models for users, publishers, articles, newsletters and approval records."""
+
 from django.contrib.auth.models import AbstractUser
 from django.core.exceptions import ValidationError
 from django.db import models

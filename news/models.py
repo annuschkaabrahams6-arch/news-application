@@ -1,4 +1,4 @@
-"""Database models for users, publishers, articles, newsletters and approval records."""
+"""Database models for the news application."""
 
 from django.contrib.auth.models import AbstractUser
 from django.core.exceptions import ValidationError

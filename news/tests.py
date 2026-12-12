@@ -1,4 +1,4 @@
-"""Automated tests for application functionality, permissions and API behaviour."""
+"""Tests for application functionality, permissions and API behaviour."""
 
 from unittest.mock import patch
 
@@ -237,7 +237,6 @@ class NewsApplicationTests(TestCase):
             ).exists()
         )
 
-
     def test_api_lists_all_approved_articles(self):
         """Verify approved articles appear without subscriptions."""
         self.article.approved = True
@@ -309,7 +308,6 @@ class NewsApplicationTests(TestCase):
             reverse("api_article_detail", args=[self.article.pk])
         )
         self.assertEqual(response.status_code, 204)
-
 
     def test_registration_role_selection(self):
         """Verify users can register with each available role."""

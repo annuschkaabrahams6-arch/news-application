@@ -15,3 +15,5 @@ staticfiles/
 # Generated documentation cache
 /docs/build/doctrees/
 /news_github.txt
+
+docs/build/html/.doctrees/

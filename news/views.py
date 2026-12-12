@@ -1,4 +1,4 @@
-"""Web views for news management, editorial approval and reader subscriptions."""
+"""Views for news management, approval and subscriptions."""
 
 import requests
 
@@ -372,8 +372,6 @@ def subscriptions(request):
         'news/form.html',
         {'form': form, 'title': 'My Subscriptions'},
     )
-
-
 
 
 @login_required

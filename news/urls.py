@@ -108,7 +108,6 @@ urlpatterns += [
 ]
 
 
-
 urlpatterns += [
     path(
         "api/articles/subscribed/",

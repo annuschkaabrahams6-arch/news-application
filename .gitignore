@@ -15,7 +15,3 @@ staticfiles/
 # Generated documentation cache
 /docs/build/doctrees/
 /news_github.txt
-
-# Generated documentation cache
-/docs/build/doctrees/
-/news_github.txt
